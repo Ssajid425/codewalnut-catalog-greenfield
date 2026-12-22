@@ -1,6 +1,9 @@
 server:
   port: 8081
 spring:
+  mvc:
+    problemdetails:
+      enabled: true
   data:
     mongodb:
       uri: ${MONGO_URI:mongodb://localhost:27017/auth}
